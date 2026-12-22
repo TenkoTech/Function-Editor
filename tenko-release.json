@@ -1,0 +1,64 @@
+{
+  "schema": "tenko.public-plugin/v1",
+  "id": "canvas-function-editor",
+  "tag": "v2.0.0",
+  "files": [
+    {
+      "path": ".gitattributes",
+      "bytes": 8,
+      "sha256": "705fd4d6451a31d36b3df7de96f83f30ac976c9b4a6d1e51671d8e2f33e2d0da"
+    },
+    {
+      "path": ".gitignore",
+      "bytes": 32,
+      "sha256": "7dd2439768760670fa458f9401e5b006c1613ee91d1be347b7b6b57a215de9be"
+    },
+    {
+      "path": "Cargo.lock",
+      "bytes": 8484,
+      "sha256": "c7a4e3f2b8d8dab263ed41ab3e5ada7b66bb7f069853e36cfb50849ddc9d291e"
+    },
+    {
+      "path": "Cargo.toml",
+      "bytes": 539,
+      "sha256": "1a1bd236b39e7a9dbddea0ed97063748aba742cbb307cca0adf60a964f56d23b"
+    },
+    {
+      "path": "README.md",
+      "bytes": 2123,
+      "sha256": "0605ab1873b00d098991626224da0d7760f834e1cd1587e47a8f0a003d042e24"
+    },
+    {
+      "path": "manifest.json",
+      "bytes": 1267,
+      "sha256": "caefcb58abe173995e633dd71990cb5b3071e5adaa5595a504651f9d7299c00a"
+    },
+    {
+      "path": "src/lib.rs",
+      "bytes": 29753,
+      "sha256": "c22f787c299b99c4ed85c52aae1fd419ba143fe0b69d96e597d44ab9336e4058"
+    },
+    {
+      "path": "wit/deps/public-services.wit",
+      "bytes": 483,
+      "sha256": "89825407bf93d0a591113bccbce670f7e3c4b2dc504f526b1f131faf7f5bc427"
+    },
+    {
+      "path": "wit/world.wit",
+      "bytes": 544,
+      "sha256": "f97ec5d5be70e32a58bb569d73c24142699305b515cd0a6261e204653ff935c9"
+    }
+  ],
+  "assets": [
+    {
+      "path": "0b444040084d79f6d33d9270e38d7f720cddfe3700dcf91ca793b545b734f158.json",
+      "bytes": 43742,
+      "sha256": "0b444040084d79f6d33d9270e38d7f720cddfe3700dcf91ca793b545b734f158"
+    },
+    {
+      "path": "function-editor.wasm",
+      "bytes": 211826,
+      "sha256": "2a3be7976e96fc034ad618e7040be00ce5acaa2dcd0cde35c7c5f63aa3875aa1"
+    }
+  ]
+}

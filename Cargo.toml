@@ -1,0 +1,25 @@
+[package]
+name = "nucleus-function-editor"
+version = "2.0.0"
+edition = "2021"
+publish = false
+
+[lib]
+name = "tenko_plugin"
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+serde_json = "1"
+wit-bindgen = "=0.51.0"
+
+[profile.release]
+# Fuel is charged per executed Wasm operation. Size-optimized code roughly
+# doubles the cost of a transport-bound event and exceeds the 100M public
+# widget budget; speed-optimized code keeps the measured worst case ~74M.
+opt-level = 3
+lto = true
+codegen-units = 1
+panic = "abort"
+strip = true
+
+[workspace]

@@ -1,0 +1,56 @@
+{
+  "id": "canvas-function-editor",
+  "group": "canvas-plugins",
+  "name": "Function Editor",
+  "version": "2.0.0",
+  "runtime": "wasm",
+  "component": "plugin.component.wasm",
+  "minApiVersion": "1.0.0",
+  "description": "Edit and explicitly run sandboxed functions through scoped public capabilities. Saving never executes source.",
+  "capabilities": {
+    "publicServices": [
+      "functions.read",
+      "functions.write",
+      "functions.execute",
+      "canvas.text.read",
+      "canvas.text.write",
+      "canvas.richtext.convert",
+      "canvas.images.import",
+      "application.layout.reset"
+    ]
+  },
+  "author": "",
+  "icon": "function-editor",
+  "enabledByDefault": true,
+  "keywords": [
+    "function",
+    "editor",
+    "library",
+    "automation"
+  ],
+  "contributes": {
+    "widgets": [
+      {
+        "id": "canvas-function-editor",
+        "label": "Function Editor",
+        "icon": "function-editor",
+        "size": {
+          "width": 520,
+          "height": 600
+        },
+        "menus": [
+          "canvas",
+          "panel"
+        ],
+        "dedup": true,
+        "formFactors": [
+          "desktop"
+        ]
+      }
+    ],
+    "coreInterface": {
+      "slot": "functions",
+      "widget": "canvas-function-editor"
+    }
+  }
+}
