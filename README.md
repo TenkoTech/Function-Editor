@@ -1,6 +1,6 @@
 # canvas-function-editor
 
-This is the editable Tenko interface for version 2.0.0. The release version comes from manifest.json.
+This is the editable Tenko interface for version 2.0.1. The release version comes from manifest.json.
 Tenko supplies the shared services and enforces each permission.
 
 ## Use this release

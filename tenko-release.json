@@ -1,7 +1,7 @@
 {
   "schema": "tenko.public-plugin/v1",
   "id": "canvas-function-editor",
-  "tag": "v2.0.0",
+  "tag": "v2.0.1",
   "files": [
     {
       "path": ".gitattributes",
@@ -26,12 +26,12 @@
     {
       "path": "README.md",
       "bytes": 2123,
-      "sha256": "0605ab1873b00d098991626224da0d7760f834e1cd1587e47a8f0a003d042e24"
+      "sha256": "b24fb0d462b743c4c93a69208d13f342f04019ff4bc84c3ce4b46d6002608b55"
     },
     {
       "path": "manifest.json",
-      "bytes": 1267,
-      "sha256": "caefcb58abe173995e633dd71990cb5b3071e5adaa5595a504651f9d7299c00a"
+      "bytes": 1483,
+      "sha256": "9dfe9c641e88d081b67ebac195a1b3484cc4d4285a3c5612ff01b1c92debf10a"
     },
     {
       "path": "src/lib.rs",
@@ -51,9 +51,9 @@
   ],
   "assets": [
     {
-      "path": "0b444040084d79f6d33d9270e38d7f720cddfe3700dcf91ca793b545b734f158.json",
-      "bytes": 43742,
-      "sha256": "0b444040084d79f6d33d9270e38d7f720cddfe3700dcf91ca793b545b734f158"
+      "path": "53d67ff71089d1b69a7b7062ab85d2117e3fcba2c8b8fb0acd1c237dd5cc0392.json",
+      "bytes": 43993,
+      "sha256": "53d67ff71089d1b69a7b7062ab85d2117e3fcba2c8b8fb0acd1c237dd5cc0392"
     },
     {
       "path": "function-editor.wasm",

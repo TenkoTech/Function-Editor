@@ -2,8 +2,23 @@
   "id": "canvas-function-editor",
   "group": "canvas-plugins",
   "name": "Function Editor",
-  "version": "2.0.0",
+  "version": "2.0.1",
   "runtime": "wasm",
+  "activation": {
+    "commands": [
+      "canvas-function-editor.open"
+    ]
+  },
+  "services": {
+    "required": [
+      "settings",
+      "vault"
+    ],
+    "optional": [
+      "document",
+      "undo"
+    ]
+  },
   "component": "plugin.component.wasm",
   "minApiVersion": "1.0.0",
   "description": "Edit and explicitly run sandboxed functions through scoped public capabilities. Saving never executes source.",
